@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@rhondahopkinsofficial | Link-in-bio Clone</title>
+    <meta
+      name="description"
+      content="Clone page inspired by @rhondahopkinsofficial Linktree profile."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWix+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkR4j8bl4qQ8iOR2R5Y6M4A8fP5fP7F3r3wA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="profile-card">
+        <img
+          class="avatar"
+          src="./rhonda-profile.png"
+          alt="Rhonda profile photo"
+          loading="eager"
+          decoding="async"
+        />
+        <p class="handle">@rhondahopkinsofficial</p>
+        <a
+          class="followers-link"
+          href="https://www.tiktok.com/@rhondahopkinsofficial"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Open TikTok account"
+          >17.8K followers</a
+        >
+        <h1 class="headline">
+          Licensed U.S. Realtor dedicated to helping renters nationwide with trusted
+          5★ service. Let's secure your next home together!
+        </h1>
+
+        <div class="pill">🔷 Serious Renters Only 🔷</div>
+
+        <div id="linksContainer" class="links" aria-label="Primary links"></div>
+
+        <nav class="socials" aria-label="Social media links">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a
+            href="https://www.tiktok.com/@rhondahopkinsofficial"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="TikTok"
+            ><i class="fa-brands fa-tiktok"></i
+          ></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Threads"><i class="fa-brands fa-threads"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </nav>
+
+        <p id="statusMessage" class="status-message" aria-live="polite"></p>
+      </section>
+
+    </main>
+
+    <div id="applyModal" class="apply-modal" aria-hidden="true">
+      <div class="apply-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="applyModalTitle">
+        <h2 id="applyModalTitle" class="apply-modal-title">Apply Here - Submit Request</h2>
+
+        <div class="apply-modal-content">
+          <p>How to Start Your Rental Process:</p>
+          <p>
+            1️⃣ Complete and Submit the Rental Request Form below in full (ensure all info is
+            accurate and detailed).
+          </p>
+          <p>
+            2️⃣ After submitting, please contact me promptly via WhatsApp or Email using my
+            official links for a faster review.
+          </p>
+          <p>
+            Once your request is received, it will be carefully reviewed and matched with
+            available properties that align with your criteria.
+          </p>
+          <p>
+            Applicants who submit their request and contact me promptly will be prioritized
+            for expedited assistance.
+          </p>
+          <p>I look forward to helping you find and secure your ideal home.</p>
+        </div>
+
+        <div class="apply-modal-actions">
+          <a
+            id="submitRentalRequestButton"
+            class="submit-request-btn"
+            href="https://docs.google.com/forms/d/e/1FAIpQLSdVuieIZJqvapPKh1HGWwkLv6lFyeTy3ucUGSj47ThllNF8Zg/viewform?pli=1"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Submit Rental Request</a
+          >
+          <div class="apply-modal-icon-actions">
+            <button
+              id="shareApplyModalButton"
+              class="apply-modal-icon-btn"
+              aria-label="Share apply form"
+            >
+              <i class="fa-solid fa-share-nodes"></i>
+            </button>
+            <button id="closeApplyModalButton" class="apply-modal-icon-btn" aria-label="Close apply popup">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
